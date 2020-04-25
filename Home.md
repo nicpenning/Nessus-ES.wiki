@@ -1,0 +1,53 @@
+# Welcome to the Nessus-ES wiki!
+
+## This is a quick start guide to get everything setup. All examples can be used in Kibana Dev Tools
+
+1. Import Index Templates
+     * ecs-1.5.0-template.json
+     * nessus-template.json
+
+`PUT _template/ecs-1.5.0`
+`{copy code from ecs-1.5.0-template.json and paste here}`
+
+`PUT _template/nessus`
+`{copy code from nessus-template.json and paste here}`
+
+2. Import Visualizations and Dashboards 
+     * nessus_saved_objects.ndjson
+
+Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
+
+3. Create Nessus API Key
+     * Assign Write to nessus-* index
+
+`PUT /_security/api_key`
+`{`
+  `"name": "nessus",`
+  `"role_descriptors": {`
+    `"nessus_import": {`
+      `"index": [`
+        `{`
+          `"names": [`
+            `"nessus-*"`
+          `],`
+          `"privileges": [`
+            `"write",`
+            `"create",`
+            `"read",`
+            `"index",`
+            `"create_index"`
+          `]`
+        `}`
+      `]`
+    `}`
+  `}`
+`}`
+
+Take the api_key and add it to nessus:{apiKey goes here} and then encode the text in base64 and that will be the key used during the next step.
+
+4. Run ImportTo-ElasticSearch-Nessus.ps1 with valid parameters
+     * Path to Nessus File (.nessus)
+     * Elastic URL
+     * API Key (Generated from step 3)
+
+5. If everything works, then you should have ingested data and should be able to view the [Vulnerability] Dashboard 
