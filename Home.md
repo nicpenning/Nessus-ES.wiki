@@ -47,9 +47,9 @@ Take the id and api_key and form this string {id}:{api_key} and then encode the 
 
 Details on how to do this here towards the bottom of the page: https://www.elastic.co/guide/en/elasticsearch/reference/current/security-api-create-api-key.html
 
-4. Run ImportTo-ElasticSearch-Nessus.ps1 with valid parameters
+4. Run ImportTo-Elasticsearch-Nessus.ps1 with valid parameters
      * Path to Nessus File (.nessus)
-     * Elastic URL
+     * Elasticsearch URL
      * API Key (Generated from step 3)
 
 5. If everything works, then you should have ingested data and should be able to view the [Vulnerability] Dashboard 
