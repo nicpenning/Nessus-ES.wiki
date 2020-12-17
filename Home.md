@@ -36,4 +36,4 @@ To make use of all of the automation scripts:
 6. Run the ExtractFrom-Nessus script supplying required variables
 7. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions [here](https://github.com/nicpenning/Nessus-ES/discussions)
 
-To fully automate the ingestion on a daily, weekly, or monthly schedule you could create a scheduled task to have the script kick off as needed.
+To fully automate the ingestion on a daily, weekly, or monthly schedule you could create a scheduled task to have the ExtractFrom-Nessus.ps1 script kick off as needed.
