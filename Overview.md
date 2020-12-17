@@ -16,4 +16,4 @@ To make use of all of the automation scripts:
 3. Uncomment the last two commented lines in the Automate-Nessus-Import script
 4. Provide required details for the Automate-Nessus-Import script inside of the ExtractFrom-Nessus script
 5. Run the ExtractFrom-Nessus script supplying required variables
-6. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions in the discussions of this project.
+6. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions [here](https://github.com/nicpenning/Nessus-ES/discussions)
