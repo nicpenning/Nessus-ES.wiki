@@ -12,7 +12,7 @@
 To make use of all of the automation scripts:
 
 1. Get Nessus API Keys [Nessus Documentation](https://docs.tenable.com/nessus/Content/GenerateAnAPIKey.htm)
-2. Clone this project to the directory of your choosing: git clone 
+2. Clone this project to the directory of your choosing: `git clone https://github.com/nicpenning/Nessus-ES.git`
 3. Uncomment the last two commented lines in the Automate-Nessus-Import script
 4. Provide required details for the Automate-Nessus-Import script inside of the ExtractFrom-Nessus script
 5. Run the ExtractFrom-Nessus script supplying required variables
