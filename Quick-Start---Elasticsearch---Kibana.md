@@ -20,29 +20,30 @@ Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved
 3. Create Nessus API Key
      * Assign Write to nessus-* index
 
-`PUT /_security/api_key`
-`{`
-  `"name": "nessus",`
-  `"role_descriptors": {`
-    `"nessus_import": {`
-      `"index": [`
-        `{`
-          `"names": [`
-            `"nessus-*"`
-          `],`
-          `"privileges": [`
-            `"write",`
-            `"create",`
-            `"read",`
-            `"index",`
-            `"create_index"`
-          `]`
-        `}`
-      `]`
-    `}`
-  `}`
-`}`
-
+```
+PUT /_security/api_key
+{
+  "name": "nessus",
+  "role_descriptors": {
+    "nessus_import": {
+      "index": [
+        {
+          "names": [
+            "nessus-*"
+          ],
+          "privileges": [
+            "write",
+            "create",
+            "read",
+            "index",
+            "create_index"
+          ]
+        }
+      ]
+    }
+  }
+}
+```
 Take the id and api_key and form this string {id}:{api_key} and then encode the text in base64 and that will be the key used during the next step.
 
 Details on how to do this here towards the bottom of the page: https://www.elastic.co/guide/en/elasticsearch/reference/current/security-api-create-api-key.html
