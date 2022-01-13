@@ -11,9 +11,9 @@ ExtractFrom-Nessus.ps1 -> Automate-NessusImport.ps1 -> ImportTo-Elasticsearch-Ne
 Note: The archive feature only works when the ArchiveFolderName (destination folder) is configured, otherwise, scans won't
 move in the Nessus Web UI. Not configuring the ArchiveFolderName is ideal for those that run re-occurring scans and are not constantly creating new scans.
 
-2. Automate-NessusImport - Call the ImportTo-Elasticsearch-Nessus script with the variables needed to ingest the .nessus files
+2. Automate-NessusImport - Calls the ImportTo-Elasticsearch-Nessus script with the variables needed to ingest the .nessus files
 * Iterates through all .nessus files in a given directory
-* Checks if .nessus file was processed on processedhashes.txt file
+* Checks if .nessus file was processed in processedhashes.txt file
 * Send unprocessed files to ImportTo-Elasticsearch-Nessus script
 * Renames .nessus files to .nessus.processed
 * Add file hash of .nessus file to processedhashes.txt file
@@ -34,8 +34,7 @@ To make use of all of the automation scripts:
 1. Setup Elasticsearch : Details [here](https://github.com/nicpenning/Nessus-ES/wiki/Quick-Start---Elasticsearch---Kibana)
 2. Get Nessus API Keys [Nessus Documentation](https://docs.tenable.com/nessus/Content/GenerateAnAPIKey.htm)
 3. Clone this project to the directory of your choosing: `git clone https://github.com/nicpenning/Nessus-ES.git`
-4. Provide required details for the Automate-Nessus-Import script inside of the ExtractFrom-Nessus script
-5. Run the ExtractFrom-Nessus script supplying required variables
-6. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions [here](https://github.com/nicpenning/Nessus-ES/discussions)
+4. Run the ExtractFrom-Nessus script supplying required variables
+5. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions [here](https://github.com/nicpenning/Nessus-ES/discussions)
 
 To fully automate the ingestion on a daily, weekly, or monthly schedule you could create a scheduled task to have the ExtractFrom-Nessus.ps1 script kick off as needed.
