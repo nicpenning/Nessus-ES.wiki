@@ -31,7 +31,7 @@ Using all three scripts performs the following:
 
 To make use of all of the automation scripts:
 
-1. Setup Elasticsearch : Details [here](https://github.com/nicpenning/Nessus-ES/wiki/Quick-Start---Elasticsearch---Kibana)
+1. Setup Elasticsearch : Details [here](https://github.com/nicpenning/Nessus-ES/wiki/Quick-Start-for-Elasticsearch-and-Kibana)
 2. Get Nessus API Keys [Nessus Documentation](https://docs.tenable.com/nessus/Content/GenerateAnAPIKey.htm)
 3. Clone this project to the directory of your choosing: `git clone https://github.com/nicpenning/Nessus-ES.git`
 4. Run the ExtractFrom-Nessus script supplying required variables
