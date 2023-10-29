@@ -2,15 +2,10 @@
 
 ## This is a quick start guide to get everything setup. All examples can be used in Kibana Dev Tools
 
-1. Import Index Templates
-     * ecs-1.5.0-template.json
-     * nessus-template.json
+1. Import Index Template
+     * [logs-nessus.vulnerability-index-template](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template)
 
-`PUT _template/ecs-1.5.0`
-`{copy code from ecs-1.5.0-template.json and paste here}`
-
-`PUT _template/nessus`
-`{copy code from nessus-template.json and paste here}`
+Copy the entire contents of the logs-nessus.vulnerability-index-template and execute it in Kibana Dev Tools
 
 2. Import Visualizations and Dashboards 
      * nessus_saved_objects.ndjson
