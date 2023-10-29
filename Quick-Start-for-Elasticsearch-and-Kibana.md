@@ -55,11 +55,11 @@ Details on how to do this here towards the bottom of the page: https://www.elast
 
 5. If everything works, then you should have ingested data and should be able to view the [Vulnerability] Dashboard 
 
-### ⚠️ Notice: The script does not work when the SSL Cipher List - ssl_cipher_list value is set to modern. My guess is this occurs on new versions of Nessus beyond 10.0.2. 🩹
+### ⚠️ Notice: The script does not work (with PowerShell 5.1) when the ssl_cipher_list value is set to modern. This may occur on versions of Nessus beyond 10.0.2. 🩹
 
-You will see an error that reads "Authentication failed because the remote party sent a TLS alert: 'HandshakeFailure'."
+It is recommended to use Powershell 7, as it is in the works to deprecate backwards compatibility to older versions of Powershell that only works on Windows. Leaving this note here for troubleshooting purposes.
 
-To workaround this, you can set the ssl_cipher_list to legacy until I find a way to securely resolve this issue in the ExtractFrom-Nessus PowerShell script.
+If you see an error that reads "Authentication failed because the remote party sent a TLS alert: 'HandshakeFailure'.", you need to the ssl_cipher_list to legacy (not recommended).
 
 To adjust this, do the following:
 
