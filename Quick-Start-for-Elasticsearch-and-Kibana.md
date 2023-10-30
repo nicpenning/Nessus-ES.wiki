@@ -39,7 +39,7 @@ PUT /_security/api_key
   }
 }
 ```
-Take the id and api_key and form this string {id}:{api_key} **and then encode the text in base64** and that will be the key used during the next step.
+Copy the Base64 Encoded Text from the output and use that as the "key". If you do not get the Base64 Encoded Text, then take the id and api_key and form this string {id}:{api_key} **and then encode the text in base64** and that will be the key used during the next step.
 
 Details on how to do this here towards the bottom of the page: https://www.elastic.co/guide/en/elasticsearch/reference/current/security-api-create-api-key.html
 
