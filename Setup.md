@@ -1,6 +1,6 @@
-# Welcome to the Nessus-ES wiki!
+# Quick Start 
 
-## This is a quick start guide to get everything setup. All examples can be used in Kibana Dev Tools
+This is a quick start guide to get everything setup. All examples can be used in Kibana Dev Tools
 
 1. Import Index Template
      * [logs-nessus.vulnerability-index-template](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template)
@@ -50,7 +50,7 @@ Details on how to do this here towards the bottom of the page: https://www.elast
 
 5. If everything works, then you should have ingested data and should be able to view the [Vulnerability] Dashboard 
 
-### ⚠️ Notice: The script does not work (with PowerShell 5.1) when the ssl_cipher_list value is set to modern. This may occur on versions of Nessus beyond 10.0.2. 🩹
+⚠️ Notice: The script does not work (with PowerShell 5.1) when the ssl_cipher_list value is set to modern. This may occur on versions of Nessus beyond 10.0.2. 🩹
 
 It is recommended to use Powershell 7, as it is in the works to deprecate backwards compatibility to older versions of Powershell that only works on Windows. Leaving this note here for troubleshooting purposes.
 
