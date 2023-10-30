@@ -1,6 +1,6 @@
-# Quick Start 
+# Guide
 
-This is a quick start guide to get everything setup. All examples can be used in Kibana Dev Tools
+This is a guide to get everything setup. All examples can be used in Kibana Dev Tools
 
 1. Import Index Template
      * [logs-nessus.vulnerability-index-template](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template)
