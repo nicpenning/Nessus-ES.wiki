@@ -1,5 +1,3 @@
-# Guide
-
 This is a guide to get everything setup. All examples can be used in Kibana Dev Tools
 
 1. Import Index Template
