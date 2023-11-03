@@ -13,16 +13,16 @@ Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved
 3. Create Nessus API Key
      * Assign Write to nessus-* index
 
-```
+```JSON
 PUT /_security/api_key
 {
-  "name": "nessus",
+  "name": "logs-nessus.vulnerability",
   "role_descriptors": {
     "nessus_import": {
       "index": [
         {
           "names": [
-            "nessus-*"
+            "logs-nessus.vulnerability"
           ],
           "privileges": [
             "write",
