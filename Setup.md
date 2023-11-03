@@ -7,6 +7,7 @@ Copy the entire contents of the logs-nessus.vulnerability-index-template and exe
 
 2. Import Visualizations and Dashboards 
      * nessus_saved_objects.ndjson
+     * cisa_2022_dashboard.ndjson
 
 Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
 
