@@ -1,20 +1,22 @@
 This is a guide to get everything setup. All examples can be used in Kibana Dev Tools
 
 1. Import Ingest Pipeline
+
+     Copy the entire contents of the logs-nessus.vulnerability.json and execute it in Kibana Dev Tools
      * [logs-nessus.vulnerability.json](https://github.com/nicpenning/Nessus-ES/blob/master/pipelines/logs-nessus.vulnerability.json)
 
-Copy the entire contents of the logs-nessus.vulnerability.json and execute it in Kibana Dev Tools
 
 2. Import Index Template
-     * [logs-nessus.vulnerability-index-template.json](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template.json)
+     Copy the entire contents of the logs-nessus.vulnerability-index-template.json and execute it in Kibana Dev Tools
+     * [logs-nessus.vulnerability-index-template.json](https://github.com/nicpenning/Nessus-ES/blob/master/templates/logs-nessus.vulnerability-index-template.json)
 
-Copy the entire contents of the logs-nessus.vulnerability-index-template.json and execute it in Kibana Dev Tools
 
-3. Import Visualizations and Dashboards 
-     * nessus_saved_objects.ndjson
-     * cisa_2022_dashboard.ndjson
+3. Import Data Views, Visualizations, Dashboards (Saved Objects)
+     Download both of the .ndjson files (links below)
+     Then go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
+     * [primary_nessus_dashboard_saved_objects.ndjson](https://github.com/nicpenning/Nessus-ES/blob/master/dashboards/primary_nessus_dashboard_saved_objects.ndjson.ndjson)
+     * [cisa_2022_dashboard.ndjson](https://github.com/nicpenning/Nessus-ES/blob/master/dashboards/cisa_2022_dashboard.ndjson)
 
-Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
 
 4. Create Nessus API Key
      * Assign Write to logs-nessus.vulnerability index
