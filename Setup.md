@@ -15,7 +15,7 @@ This is a guide to get everything setup. All examples can be used in Kibana Dev 
 
      Download both of the .ndjson files (links below)
 
-     Then go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
+     Then Open Kibana and navigate to Stack Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
      * [primary_nessus_dashboard_saved_objects.ndjson](https://github.com/nicpenning/Nessus-ES/blob/master/dashboards/primary_nessus_dashboard_saved_objects.ndjson)
      * [cisa_2022_dashboard.ndjson](https://github.com/nicpenning/Nessus-ES/blob/master/dashboards/cisa_2022_dashboard.ndjson)
 
