@@ -1,17 +1,22 @@
 This is a guide to get everything setup. All examples can be used in Kibana Dev Tools
 
-1. Import Index Template
+1. Import Ingest Pipeline
+     * [logs-nessus.vulnerability.json](https://github.com/nicpenning/Nessus-ES/blob/master/pipelines/logs-nessus.vulnerability.json)
+
+Copy the entire contents of the logs-nessus.vulnerability.json and execute it in Kibana Dev Tools
+
+2. Import Index Template
      * [logs-nessus.vulnerability-index-template.json](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template.json)
 
 Copy the entire contents of the logs-nessus.vulnerability-index-template.json and execute it in Kibana Dev Tools
 
-2. Import Visualizations and Dashboards 
+3. Import Visualizations and Dashboards 
      * nessus_saved_objects.ndjson
      * cisa_2022_dashboard.ndjson
 
 Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
 
-3. Create Nessus API Key
+4. Create Nessus API Key
      * Assign Write to logs-nessus.vulnerability index
 
 ```JSON
@@ -42,12 +47,12 @@ Copy the `encoded` text from the output and use that as the "key". If you do not
 
 Details on how to do this here towards the bottom of the page: https://www.elastic.co/guide/en/elasticsearch/reference/current/security-api-create-api-key.html#security-api-create-api-key-example
 
-4. Run ImportTo-Elasticsearch-Nessus.ps1 with valid parameters
+5. Run ImportTo-Elasticsearch-Nessus.ps1 with valid parameters
      * Path to Nessus File (.nessus)
      * Elasticsearch URL
      * API Key (Generated from step 3)
 
-5. If everything works, then you should have ingested data and should be able to view the [Vulnerability] Dashboard 
+6. If everything works, then you should have ingested data and should be able to view the [Vulnerability] Dashboard 
 
 ⚠️ Notice: The script does not work (with PowerShell 5.1) when the ssl_cipher_list value is set to modern. This may occur on versions of Nessus beyond 10.0.2. 🩹
 
