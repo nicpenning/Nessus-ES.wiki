@@ -1,9 +1,9 @@
 This is a guide to get everything setup. All examples can be used in Kibana Dev Tools
 
 1. Import Index Template
-     * [logs-nessus.vulnerability-index-template](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template)
+     * [logs-nessus.vulnerability-index-template.json](https://github.com/nicpenning/Nessus-ES/blob/master/logs-nessus.vulnerability-index-template.json)
 
-Copy the entire contents of the logs-nessus.vulnerability-index-template and execute it in Kibana Dev Tools
+Copy the entire contents of the logs-nessus.vulnerability-index-template.json and execute it in Kibana Dev Tools
 
 2. Import Visualizations and Dashboards 
      * nessus_saved_objects.ndjson
@@ -12,7 +12,7 @@ Copy the entire contents of the logs-nessus.vulnerability-index-template and exe
 Go to Kibana -> Management -> Saved Objects -> Import -> Select the nessus_saved_objects.ndjson file -> Import
 
 3. Create Nessus API Key
-     * Assign Write to nessus-* index
+     * Assign Write to logs-nessus.vulnerability index
 
 ```JSON
 PUT /_security/api_key
