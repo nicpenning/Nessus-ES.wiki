@@ -60,7 +60,7 @@ Details on how to do this here towards the bottom of the page: https://www.elast
 
 ⚠️ Notice: The script does not work (with PowerShell 5.1) when the ssl_cipher_list value is set to modern. This may occur on versions of Nessus beyond 10.0.2. 🩹
 
-It is recommended to use Powershell 7, as it is in the works to deprecate backwards compatibility to older versions of Powershell that only works on Windows. Leaving this note here for troubleshooting purposes.
+It is required to use PowerShell 7, as PowerShell 5.1 usage for this script will not work. However, I am leaving this note here for troubleshooting purposes.
 
 If you see an error that reads "Authentication failed because the remote party sent a TLS alert: 'HandshakeFailure'.", you need to the ssl_cipher_list to legacy (not recommended).
 
