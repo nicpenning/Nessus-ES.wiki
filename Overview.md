@@ -2,7 +2,14 @@ This is a high-level overview of what you can do with this project.
 
 Invoke-NessusTo-Elastic.ps1
 
-Option 1. Downloads scans from the My Scans folder (or custom folder) and move them to a different folder of your choosing for archival purposes.
+Option 0. Use this script to configure an Elastic stack to properly ingest and visualize the Nessus scan data before ingestion.
+1. Check for Elasticsearch URL, Kibana Url, and elastic credentials
+2. Import Ingest Pipelines
+3. Import Index Template
+4. Import Saved Objects (Dashboards / Data Views)
+5. Create Nessus API Key
+
+Option 1. Downloads scans from the Nessus My Scans folder (or custom folder) and move them to a different folder of your choosing for archival purposes.
 1. Downloads Nessus File
 2. Moves scan in the Nessus Web UI from the source folder (configurable) to the destination folder (configurable)
 
@@ -10,21 +17,17 @@ Note: The archive feature only works when the Nessus_Archive_Folder_Name  (desti
 move in the Nessus Web UI. Not configuring the Nessus_Archive_Folder_Name is ideal for those that run re-occurring scans and are not constantly creating new scans.
 
 Option 2. Parses a single Nessus XML report and imports it into Elasticsearch using the _bulk API.
-1. Ingests a .nessus file into Elasticsearch
 
-Option 3. Automatically checks for any unprocessed .nessus files and ingest them into Elastic.
+Option 3. Parses multiple Nessus files from a provided directory. 
+
+Option 4. Automatically checks for any unprocessed .nessus files and ingest them into Elastic.
 1. Downloads .nessus files
 2. Moves Nessus scans from the source folder to the destination folder in the Nessus Web UI (Only when Nessus_Archive_Folder_Name is configured)
 3. Ingests .nessus files
 4. Adds hash of .nessus file to ensure the scan hasn't been processed
 5. Renames .nessus to .processed
 
-Option 4. - Use this script to configure an Elastic stack to properly ingest and visualize the Nessus scan data before ingestion.
-1. Check for Elasticsearch URL, Kibana Url, and elastic credentials
-2. Import Ingest Pipelines
-3. Import Index Template
-4. Import Saved Objects (Dashboards / Data Views)
-5. Create Nessus API Key
+Option 5. Purges the ProcessedHashes.txt file and renames any .processed file to their respective original file name so that the files may be processed again. 
 
 ## Requirements
 1. Setup Elasticsearch : Step by step instruction 👉🏻 Option 4 above!
