@@ -30,7 +30,7 @@ Option 4. Automatically checks for any unprocessed .nessus files and ingest them
 Option 5. Purges the ProcessedHashes.txt file and renames any .processed file to their respective original file name so that the files may be processed again. 
 
 ## Requirements
-1. Setup Elasticsearch : Step by step instruction 👉🏻 Option 4 above!
+1. Setup Elasticsearch : Step by step instruction 👉🏻 Option 0 above!
 2. Get Nessus API Keys [Nessus Documentation](https://docs.tenable.com/nessus/Content/GenerateAnAPIKey.htm)
 3. Clone this project to the directory of your choosing: `git clone https://github.com/nicpenning/Nessus-ES.git`
 4. Run the Invoke-NessusTo-Elastic.ps1 script supplying required variables for your use case and using the guided options.
