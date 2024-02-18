@@ -7,7 +7,7 @@ Option 0. Use this script to configure an Elastic stack to properly ingest and v
 2. Import Ingest Pipelines
 3. Import Index Template
 4. Import Saved Objects (Dashboards / Data Views)
-5. Create Nessus API Key
+5. Create Elasticsearch API Key for Nessus data ingest
 
 Option 1. Downloads scans from the Nessus My Scans folder (or custom folder) and move them to a different folder of your choosing for archival purposes.
 1. Downloads Nessus File
@@ -32,10 +32,10 @@ Option 5. Purges the ProcessedHashes.txt file and renames any .processed file to
 Option 10. Deletes the oldest scan found in the scan history. However, this is only supported with those that have Nessus Manager which is no longer available to purchase. This has not been tested but lives here for those that do have the APIs available and also for the hope that this API endpoint will be made available again to all Nessus users.
 
 ## Requirements
-1. Setup Elasticsearch : Step by step instruction 👉🏻 Option 0 above!
-2. Get Nessus API Keys [Nessus Documentation](https://docs.tenable.com/nessus/Content/GenerateAnAPIKey.htm)
-3. Clone this project to the directory of your choosing: `git clone https://github.com/nicpenning/Nessus-ES.git`
+1. Get Nessus API Keys [Nessus Documentation](https://docs.tenable.com/nessus/Content/GenerateAnAPIKey.htm).
+2. Clone this project to the directory of your choosing: `git clone https://github.com/nicpenning/Nessus-ES.git`
+3. Setup Elasticsearch : Step by step instruction 👉🏻 Option 0 above!
 4. Run the Invoke-NessusTo-Elastic.ps1 script supplying required variables for your use case and using the guided options.
-5. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions [here](https://github.com/nicpenning/Nessus-ES/discussions)
+5. Watch the Nessus files get downloaded and then ingested into Elasticsearch - Resolve any issues along the way / Ask questions [here](https://github.com/nicpenning/Nessus-ES/discussions).
 
 To fully automate the ingestion on a daily, weekly, or monthly schedule you could create a scheduled task to have the Invoke-NessusTo-Elastic.ps1 script kick off as needed.
