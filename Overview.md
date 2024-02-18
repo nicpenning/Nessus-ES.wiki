@@ -29,7 +29,7 @@ Option 4. Automatically checks for any unprocessed .nessus files and ingest them
 
 Option 5. Purges the ProcessedHashes.txt file and renames any .processed file to their respective original file name so that the files may be processed again. 
 
-Option 6. Deletes the oldest scan found in the scan history. However, this is only supported with those that have Nessus Manager which is no longer available to purchase. This has not been tested but lives here for those that do have the APIs available and also for the hope that this API endpoint will be made available again to all Nessus users.
+Option 10. Deletes the oldest scan found in the scan history. However, this is only supported with those that have Nessus Manager which is no longer available to purchase. This has not been tested but lives here for those that do have the APIs available and also for the hope that this API endpoint will be made available again to all Nessus users.
 
 ## Requirements
 1. Setup Elasticsearch : Step by step instruction 👉🏻 Option 0 above!
